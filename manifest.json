@@ -1,0 +1,56 @@
+{
+  "manifest_version": 2,
+  "name": "Pop!_OS Dark Purple",
+  "version": "1.0.0",
+  "description": "Warm near-black Firefox chrome with the purple accent from Pop!_OS COSMIC.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pop-os-dark-purple@firefox-theme",
+      "strict_min_version": "96.0"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#232120",
+      "frame_inactive": "#272422",
+      "tab_background_text": "#D6CDCA",
+      "tab_selected": "#3B2F40",
+      "tab_text": "#F6EEF6",
+      "tab_line": "#E79CFE",
+      "tab_loading": "#E79CFE",
+      "toolbar": "#302C2A",
+      "toolbar_text": "#F3ECE9",
+      "icons": "#E4DAD6",
+      "icons_attention": "#E79CFE",
+      "toolbar_bottom_separator": "#201D1C",
+      "toolbar_vertical_separator": "#564C48",
+      "toolbar_field": "#211E1D",
+      "toolbar_field_text": "#F3ECE9",
+      "toolbar_field_border": "#625650",
+      "toolbar_field_focus": "#211E1D",
+      "toolbar_field_text_focus": "#F3ECE9",
+      "toolbar_field_border_focus": "#E79CFE",
+      "toolbar_field_highlight": "#E79CFE",
+      "toolbar_field_highlight_text": "#291B2D",
+      "button_background_hover": "#473849",
+      "button_background_active": "#59405E",
+      "popup": "#2D2827",
+      "popup_text": "#F3ECE9",
+      "popup_border": "#625650",
+      "popup_highlight": "#513A56",
+      "popup_highlight_text": "#FAEEFC",
+      "sidebar": "#272321",
+      "sidebar_text": "#F3ECE9",
+      "sidebar_border": "#564C48",
+      "sidebar_highlight": "#513A56",
+      "sidebar_highlight_text": "#FAEEFC",
+      "ntp_background": "#232120",
+      "ntp_text": "#F3ECE9",
+      "ntp_card_background": "#302C2A"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "auto"
+    }
+  }
+}
